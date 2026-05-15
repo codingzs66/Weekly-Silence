@@ -1,4 +1,4 @@
-Weekly Silence
+Weekly Silence:
 An Android phone app which allows the user to set phone to vibrate mode for set recurring periods on specific days of the week.
 
 How to use:
